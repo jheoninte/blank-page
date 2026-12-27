@@ -1,0 +1,1713 @@
+<!DOCTYPE html>
+<html lang="ko" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>空白奇譚 〜生なる走馬燈〜 | Blank Page ~Endless Tales~ Official Site</title>
+  <meta name="description" content="COMINO Original BL Visual Novel IP『空白奇譚 〜生なる走馬燈〜 (Blank Page ~Endless Tales~)』공식 포털. 모바일·PC 게임, 보이스 드라마, 공식 코믹스 및 캐릭터 소개." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://blank-page.comino.app/" />
+  <meta property="og:title" content="空白奇譚 〜生なる走馬燈〜 | Blank Page ~Endless Tales~ Official Site" />
+  <meta property="og:description" content="그 “공백” 속에, 분명 진실이 있다―― COMINO 오리지널 BL 비주얼 노벨 IP 공식 홈페이지." />
+  <meta property="og:image" content="https://blank-page.comino.app/assets/kv_banner.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="空白奇譚 〜生なる走馬燈〜 | Blank Page ~Endless Tales~" />
+  <meta name="twitter:image" content="https://blank-page.comino.app/assets/kv_banner.jpg" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23b8252c'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23f3eee5' font-family='serif' font-size='38'%3E%E7%99%BD%3C/text%3E%3C/svg%3E" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <style>
+    :root {
+      --sumi: #0e0d0d;
+      --sumi-soft: #171515;
+      --washi: #f3eee5;
+      --washi-deep: #e8e0d2;
+      --ink: #1a1716;
+      --ink-muted: #645c54;
+      --vermilion: #b8252c;
+      --vermilion-hover: #9c1d23;
+      --brass: #a38859;
+    }
+
+    body {
+      background-color: var(--sumi);
+      color: var(--washi);
+      font-family: "Inter", "Apple SD Gothic Neo", "Noto Sans KR", "Hiragino Kaku Gothic ProN", "Noto Sans JP", system-ui, sans-serif;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .font-mincho {
+      font-family: "Georgia", "Noto Serif KR", "Hiragino Mincho ProN", "Yu Mincho", "Times New Roman", serif;
+    }
+
+    .writing-vertical {
+      writing-mode: vertical-rl;
+      text-orientation: upright;
+    }
+
+    /* Subtle washi paper grain */
+    .bg-washi {
+      background-color: var(--washi);
+      color: var(--ink);
+      background-image: radial-gradient(rgba(26, 23, 22, 0.03) 1px, transparent 0);
+      background-size: 24px 24px;
+    }
+
+    .bg-sumi {
+      background-color: var(--sumi);
+      color: var(--washi);
+    }
+
+    .hairline-dark {
+      border-color: rgba(243, 238, 229, 0.14);
+    }
+
+    .hairline-light {
+      border-color: rgba(26, 23, 22, 0.14);
+    }
+
+    .logo-tile {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 1.55em;
+      height: 1.55em;
+      border: 1px solid rgba(243, 238, 229, 0.35);
+      background: #141212;
+      color: #f3eee5;
+      line-height: 1;
+    }
+
+    .logo-tile-red {
+      background: var(--vermilion);
+      border-color: var(--vermilion);
+      color: #f3eee5;
+    }
+
+    .tab-underline-active {
+      color: var(--washi);
+      border-bottom-color: var(--vermilion);
+    }
+
+    .filter-underline-active {
+      color: var(--vermilion);
+      border-bottom-color: var(--vermilion);
+    }
+
+    @keyframes subtleReveal {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .reveal-fade {
+      animation: subtleReveal 0.32s ease-out forwards;
+    }
+  </style>
+</head>
+<body class="selection:bg-[#b8252c] selection:text-[#f3eee5]">
+
+  <!-- Minimal Editorial Navigation -->
+  <header class="fixed top-0 inset-x-0 z-40 bg-[#0e0d0d]/92 backdrop-blur-md border-b hairline-dark">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 h-14 flex items-center justify-between gap-4">
+      <a href="#hero" class="flex items-center gap-2.5 shrink-0 group">
+        <span class="w-6 h-6 bg-[#b8252c] text-[#f3eee5] font-mincho text-xs flex items-center justify-center tracking-normal">白</span>
+        <span class="font-mincho text-sm tracking-[0.22em] text-[#f3eee5]">空白奇譚</span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-xs tracking-[0.18em] uppercase text-[#b5ada1]" aria-label="Primary">
+        <a href="#story" data-i18n="nav_story" class="hover:text-[#f3eee5] transition">Story</a>
+        <a href="#characters" data-i18n="nav_characters" class="hover:text-[#f3eee5] transition">Characters</a>
+        <a href="#mediamix" data-i18n="nav_mediamix" class="hover:text-[#f3eee5] transition">Media Mix</a>
+        <a href="#spec" data-i18n="nav_spec" class="hover:text-[#f3eee5] transition">Spec</a>
+      </nav>
+
+      <div class="flex items-center gap-4">
+        <div class="flex items-center gap-2 text-[11px] tracking-widest" role="group" aria-label="Language switcher">
+          <button type="button" data-lang-btn="ko" class="lang-btn pb-0.5 border-b transition">KO</button>
+          <span class="text-[#524c46]">/</span>
+          <button type="button" data-lang-btn="ja" class="lang-btn pb-0.5 border-b transition">JA</button>
+          <span class="text-[#524c46]">/</span>
+          <button type="button" data-lang-btn="en" class="lang-btn pb-0.5 border-b transition">EN</button>
+        </div>
+
+        <button type="button" id="openInquiryBtn" class="hidden sm:inline-block text-[11px] tracking-[0.16em] uppercase px-3 py-1.5 border border-[#f3eee5]/25 text-[#f3eee5] hover:border-[#b8252c] hover:bg-[#b8252c] transition">
+          <span data-i18n="nav_inquiry">IP Inquiry</span>
+        </button>
+
+        <button type="button" id="mobileMenuBtn" class="md:hidden text-[#f3eee5] p-1" aria-label="Open menu" aria-expanded="false">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="square" d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="hidden md:hidden bg-[#0e0d0d] border-t hairline-dark px-5 py-4 space-y-3 text-xs tracking-[0.18em] uppercase">
+      <a href="#story" data-i18n="nav_story" class="mobile-nav-link block py-1.5 text-[#d8d0c5] hover:text-white">Story</a>
+      <a href="#characters" data-i18n="nav_characters" class="mobile-nav-link block py-1.5 text-[#d8d0c5] hover:text-white">Characters</a>
+      <a href="#mediamix" data-i18n="nav_mediamix" class="mobile-nav-link block py-1.5 text-[#d8d0c5] hover:text-white">Media Mix</a>
+      <a href="#spec" data-i18n="nav_spec" class="mobile-nav-link block py-1.5 text-[#d8d0c5] hover:text-white">Spec</a>
+      <button type="button" id="mobileInquiryBtn" class="w-full mt-2 py-2.5 border border-[#b8252c] bg-[#b8252c] text-[#f3eee5] tracking-[0.16em]">
+        <span data-i18n="nav_inquiry">IP Inquiry</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO: Full Editorial Stage (Sumi Ink) -->
+    <section id="hero" class="relative min-h-[92vh] bg-sumi flex items-center pt-20 pb-16 overflow-hidden">
+      <!-- Subtle Atmospheric Backdrop -->
+      <div class="absolute inset-0 z-0">
+        <img id="heroBackdropImg" alt="" class="w-full h-full object-cover object-center opacity-20 grayscale-[25%]" />
+        <div class="absolute inset-0 bg-gradient-to-r from-[#0e0d0d] via-[#0e0d0d]/88 to-[#0e0d0d]/55"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-[#0e0d0d] via-transparent to-[#0e0d0d]/70"></div>
+      </div>
+
+      <div class="relative z-10 max-w-6xl mx-auto px-5 sm:px-8 w-full">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+          <!-- Left Editorial Column -->
+          <div class="lg:col-span-6 space-y-8">
+            <div class="space-y-4">
+              <p class="text-[11px] tracking-[0.32em] uppercase text-[#a38859]">
+                COMINO ORIGINAL VISUAL NOVEL — OFFICIAL IP PORTAL
+              </p>
+
+              <!-- Iconic Official-Style Title Lockup -->
+              <div class="space-y-2.5">
+                <h1 class="font-mincho text-3xl sm:text-4xl lg:text-[42px] font-normal tracking-[0.14em] flex items-center gap-1.5" aria-label="空白奇譚">
+                  <span class="logo-tile">空</span>
+                  <span class="logo-tile logo-tile-red">白</span>
+                  <span class="logo-tile">奇</span>
+                  <span class="logo-tile">譚</span>
+                </h1>
+                <div class="flex items-center gap-3 pt-1">
+                  <span class="h-px w-8 bg-[#b8252c]"></span>
+                  <p data-i18n="hero_subtitle" class="font-mincho text-base sm:text-lg tracking-[0.26em] text-[#e6ded0]">
+                    生なる走馬燈
+                  </p>
+                </div>
+                <p class="text-xs tracking-[0.24em] uppercase text-[#8f877c]">
+                  Blank Page ~Endless Tales~
+                </p>
+              </div>
+            </div>
+
+            <blockquote data-i18n="hero_tagline" class="font-mincho text-lg sm:text-xl text-[#f3eee5] leading-relaxed border-l border-[#b8252c] pl-4">
+              그 “공백” 속에, 분명 진실이 있다――
+            </blockquote>
+
+            <p data-i18n="hero_lead" class="text-sm sm:text-[15px] text-[#b9b0a4] leading-[1.9] max-w-lg">
+              지루한 나날을 보내던 주인공이 우연히 들른 고서점에서 발견한 한 권의 책. 궁금함에 페이지를 넘긴 순간 의식을 잃고, 눈을 뜬 곳은 낯설고도 그리운 학원이었다. 당신은 어떤 선택을 내릴 것인가.
+            </p>
+
+            <!-- Sharp Architectural Action Links -->
+            <div class="flex flex-wrap items-center gap-3 pt-1">
+              <a
+                href="https://apps.apple.com/jp/app/bl-%E3%82%84%E3%81%8A%E3%81%84-%E5%A5%B3%E6%80%A7%E5%90%91%E3%81%91%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AA%E3%83%BC%E3%83%8E%E3%83%99%E3%83%AB%E3%82%B2%E3%83%BC%E3%83%A0-%E7%A9%BA%E7%99%BD%E5%A5%87%E8%AD%9A/id1659173501"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-between gap-4 px-5 py-3 bg-[#b8252c] hover:bg-[#9c1d23] text-[#f3eee5] text-xs tracking-[0.14em] uppercase transition"
+              >
+                <span data-i18n="cta_appstore">App Store (iOS)</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+
+              <a
+                href="https://www.dlsite.com/bl/work/=/product_id/RJ01114647.html"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-between gap-4 px-5 py-3 border border-[#f3eee5]/30 hover:border-[#f3eee5] text-[#f3eee5] text-xs tracking-[0.14em] uppercase transition"
+              >
+                <span data-i18n="cta_dlsite">DLsite PC (RJ01114647)</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+
+            <!-- Quiet Editorial Metadata Line (No SaaS KPI Cards) -->
+            <div class="pt-4 border-t hairline-dark flex flex-wrap items-center gap-x-6 gap-y-2 text-[11px] tracking-[0.14em] text-[#8f877c]">
+              <span>iOS · Android · Windows PC</span>
+              <span>App Store ★4.5 (3,108)</span>
+              <span data-i18n="hero_meta_lang">21개 언어 · 이중 자막</span>
+            </div>
+          </div>
+
+          <!-- Right Artwork Stage -->
+          <div class="lg:col-span-6 flex items-center justify-center lg:justify-end gap-5">
+            <!-- Vertical Japanese Poetic Accent (Desktop) -->
+            <div class="hidden xl:flex flex-col items-center gap-3 self-stretch justify-center">
+              <span class="w-px h-10 bg-[#b8252c]/70"></span>
+              <p class="writing-vertical font-mincho text-xs tracking-[0.35em] text-[#cfc6b8]/80 select-none">
+                その空白に、きっと、真実がある
+              </p>
+              <span class="w-px h-10 bg-[#f3eee5]/20"></span>
+            </div>
+
+            <div class="w-full max-w-[460px] space-y-3">
+              <button type="button" id="openKvModalBtn" class="group relative w-full block border border-[#f3eee5]/20 bg-[#141212] overflow-hidden text-left focus:outline-none">
+                <div id="kvAspectWrap" class="aspect-square w-full overflow-hidden">
+                  <img id="heroKvImg" alt="空白奇譚 〜生なる走馬燈〜 Official Key Visual" class="w-full h-full object-cover object-top group-hover:scale-[1.03] transition duration-700" />
+                </div>
+                <div class="absolute bottom-0 inset-x-0 p-3.5 bg-gradient-to-t from-[#0e0d0d]/90 via-[#0e0d0d]/40 to-transparent flex items-end justify-between">
+                  <span data-i18n="kv_caption" class="text-[11px] tracking-[0.12em] text-[#e6ded0]">Key Visual — asua</span>
+                  <span class="text-[10px] tracking-[0.2em] uppercase text-[#a38859] group-hover:text-[#f3eee5] transition">ZOOM ↗</span>
+                </div>
+              </button>
+
+              <div class="flex items-center justify-between text-[11px] tracking-[0.18em] uppercase text-[#8f877c]">
+                <div class="flex items-center gap-4">
+                  <button type="button" data-kv-mode="clean" class="kv-mode-btn pb-1 border-b transition">
+                    <span data-i18n="kv_btn_clean">01 / Original</span>
+                  </button>
+                  <button type="button" data-kv-mode="banner" class="kv-mode-btn pb-1 border-b transition">
+                    <span data-i18n="kv_btn_banner">02 / Title Banner</span>
+                  </button>
+                </div>
+                <a href="#mediamix" class="hover:text-[#f3eee5] transition" data-i18n="cta_explore_ip">Media Mix ↓</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- STORY & GALLERY: Antique Washi Paper Section -->
+    <section id="story" class="bg-washi py-24 sm:py-28 border-t hairline-light">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <!-- Editorial Section Header -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-10 border-b hairline-light mb-12">
+          <div class="space-y-2">
+            <p class="text-[11px] tracking-[0.3em] uppercase text-[#b8252c] font-semibold">I — Story &amp; Visuals</p>
+            <h2 data-i18n="story_heading" class="font-mincho text-3xl sm:text-4xl text-[#1a1716] tracking-wide">
+              백지의 책이 여는 주마등의 기록
+            </h2>
+          </div>
+          <p data-i18n="story_sub" class="text-sm text-[#645c54] max-w-md leading-relaxed">
+            괴이에 휘말린 소년들과 전 페이지가 백지인 책 『〇〇〇의 이야기』. 선택지에 따라 운명이 갈라지는 멀티 엔딩 비주얼 노벨.
+          </p>
+        </div>
+
+        <div class="grid lg:grid-cols-12 gap-10 items-start">
+          <!-- Left: Event CG & Screenshots -->
+          <div class="lg:col-span-7 space-y-6">
+            <button type="button" id="cgTriggerBtn" class="group relative w-full block border hairline-light bg-[#1a1716] overflow-hidden text-left">
+              <img id="storyCgImg" alt="空白奇譚 Official Event CG" class="w-full h-64 sm:h-80 object-cover group-hover:scale-[1.02] transition duration-700" />
+              <div class="absolute bottom-0 inset-x-0 px-4 py-3 bg-gradient-to-t from-[#0e0d0d]/85 to-transparent flex items-center justify-between text-xs text-[#f3eee5]">
+                <span data-i18n="world_caption" class="tracking-wider">Official Event CG</span>
+                <span class="text-[10px] tracking-[0.2em] uppercase text-[#e6ded0]">Enlarge ↗</span>
+              </div>
+            </button>
+
+            <!-- In-Game Screenshots -->
+            <div class="space-y-2.5">
+              <div class="flex items-center justify-between text-[11px] tracking-[0.2em] uppercase text-[#645c54]">
+                <span data-i18n="ss_heading">In-Game Screenshots</span>
+                <span data-i18n="ss_hint">Click to view full size</span>
+              </div>
+              <div class="grid grid-cols-3 gap-3">
+                <button type="button" data-ss="akito" class="ss-trigger group relative overflow-hidden border hairline-light bg-[#1a1716]">
+                  <img id="ssAkitoImg" alt="In-game screenshot Akito" class="w-full h-24 sm:h-28 object-cover group-hover:scale-105 transition duration-500" />
+                  <span class="absolute bottom-1.5 left-2 text-[10px] tracking-widest uppercase bg-[#0e0d0d]/80 text-[#f3eee5] px-1.5 py-0.5">Akito</span>
+                </button>
+                <button type="button" data-ss="shuugo" class="ss-trigger group relative overflow-hidden border hairline-light bg-[#1a1716]">
+                  <img id="ssShuugoImg" alt="In-game screenshot Shugo" class="w-full h-24 sm:h-28 object-cover group-hover:scale-105 transition duration-500" />
+                  <span class="absolute bottom-1.5 left-2 text-[10px] tracking-widest uppercase bg-[#0e0d0d]/80 text-[#f3eee5] px-1.5 py-0.5">Shugo</span>
+                </button>
+                <button type="button" data-ss="kyou" class="ss-trigger group relative overflow-hidden border hairline-light bg-[#1a1716]">
+                  <img id="ssKyouImg" alt="In-game screenshot Kyou" class="w-full h-24 sm:h-28 object-cover group-hover:scale-105 transition duration-500" />
+                  <span class="absolute bottom-1.5 left-2 text-[10px] tracking-widest uppercase bg-[#0e0d0d]/80 text-[#f3eee5] px-1.5 py-0.5">Kyou</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Editorial 3-Column Feature Notes (No Icon Boxes) -->
+            <div class="grid sm:grid-cols-3 gap-6 pt-4 border-t hairline-light">
+              <div class="space-y-1.5">
+                <div class="text-[11px] font-mono text-[#b8252c]">01</div>
+                <h3 data-i18n="pillar1_title" class="font-mincho text-sm font-bold text-[#1a1716]">백지의 책</h3>
+                <p data-i18n="pillar1_desc" class="text-xs text-[#645c54] leading-relaxed">
+                  고서점에서 펼친 전 페이지 백지의 책 『〇〇〇의 이야기』와 함께 시작되는 괴이.
+                </p>
+              </div>
+              <div class="space-y-1.5">
+                <div class="text-[11px] font-mono text-[#b8252c]">02</div>
+                <h3 data-i18n="pillar2_title" class="font-mincho text-sm font-bold text-[#1a1716]">분기되는 선택</h3>
+                <p data-i18n="pillar2_desc" class="text-xs text-[#645c54] leading-relaxed">
+                  탭으로 몰입하는 서사와 선택에 따라 해피·배드 엔딩으로 갈리는 멀티 엔딩 구조.
+                </p>
+              </div>
+              <div class="space-y-1.5">
+                <div class="text-[11px] font-mono text-[#b8252c]">03</div>
+                <h3 data-i18n="pillar3_title" class="font-mincho text-sm font-bold text-[#1a1716]">이중 언어 자막</h3>
+                <p data-i18n="pillar3_desc" class="text-xs text-[#645c54] leading-relaxed">
+                  21개 언어를 지원하며 두 언어를 동시에 표시해 감상하는 글로벌 노벨 시스템.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Authentic Book-Page Dual-Subtitle Reader -->
+          <div class="lg:col-span-5 bg-[#faf6ef] border border-[#1a1716]/15 p-6 sm:p-8 shadow-sm space-y-6">
+            <div class="flex items-baseline justify-between border-b hairline-light pb-4">
+              <div>
+                <p class="text-[10px] tracking-[0.26em] uppercase text-[#b8252c]">Dual-Subtitle Excerpt</p>
+                <h3 data-i18n="dual_title" class="font-mincho text-xl text-[#1a1716] mt-1">이중 자막 노벨 체험</h3>
+              </div>
+              <span id="pairBadge" class="text-[11px] font-mono text-[#645c54]">JA / KO</span>
+            </div>
+
+            <!-- Chapter Index -->
+            <div class="flex items-center gap-5 text-xs border-b hairline-light pb-3" role="tablist" aria-label="Prologue scenes">
+              <button type="button" data-scene="0" class="scene-btn pb-1 border-b-2 transition font-mincho">一. 古書店</button>
+              <button type="button" data-scene="1" class="scene-btn pb-1 border-b-2 transition font-mincho">二. 頁を捲る</button>
+              <button type="button" data-scene="2" class="scene-btn pb-1 border-b-2 transition font-mincho">三. 選択</button>
+            </div>
+
+            <!-- Book Page Content -->
+            <div class="min-h-[195px] flex flex-col justify-between py-2 space-y-5">
+              <div class="space-y-4">
+                <div id="sceneLabel" class="text-[10px] tracking-[0.24em] uppercase text-[#8a8076]">SCENE 01 / ANTIQUE BOOKSTORE</div>
+                <p id="primaryLine" class="font-mincho text-lg sm:text-xl text-[#1a1716] leading-[1.85]"></p>
+                <div class="w-10 h-px bg-[#b8252c]/50"></div>
+                <p id="secondaryLine" class="text-sm text-[#574f48] leading-[1.8]"></p>
+              </div>
+
+              <div class="flex items-center justify-between pt-4 border-t hairline-light">
+                <div class="flex items-center gap-2 text-[11px] font-mono">
+                  <button type="button" data-pair="ja-ko" class="pair-btn px-2 py-0.5 transition">JA+KO</button>
+                  <button type="button" data-pair="ja-en" class="pair-btn px-2 py-0.5 transition">JA+EN</button>
+                  <button type="button" data-pair="ko-en" class="pair-btn px-2 py-0.5 transition">KO+EN</button>
+                </div>
+                <button type="button" id="nextSceneBtn" class="text-xs font-mincho text-[#b8252c] hover:text-[#1a1716] tracking-wider transition">
+                  <span data-i18n="dual_next">다음 페이지</span> →
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHARACTERS: Deep Sumi Editorial Showcase -->
+    <section id="characters" class="bg-sumi py-24 sm:py-28 border-t hairline-dark">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-8 border-b hairline-dark mb-10">
+          <div class="space-y-2">
+            <p class="text-[11px] tracking-[0.3em] uppercase text-[#a38859]">II — Characters</p>
+            <h2 data-i18n="char_heading" class="font-mincho text-3xl sm:text-4xl text-[#f3eee5] tracking-wide">
+              등장인물
+            </h2>
+          </div>
+          <p data-i18n="char_sub" class="text-sm text-[#9c9489] max-w-md">
+            괴이에 휘말린 주역 3인과 수수께끼의 인물. (Character Design: asua)
+          </p>
+        </div>
+
+        <!-- Clean Character Selector Strip -->
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-0 border-b hairline-dark mb-12" role="tablist" aria-label="Characters">
+          <button type="button" data-char="akito" class="char-tab flex items-center gap-3.5 py-4 px-3 border-b-2 border-transparent text-left text-[#8f877c] hover:text-[#f3eee5] transition">
+            <img id="tabAkitoImg" alt="月代 秋斗" class="w-10 h-10 object-cover object-top border hairline-dark shrink-0" />
+            <div class="min-w-0">
+              <div class="font-mincho text-sm sm:text-base truncate">月代 秋斗</div>
+              <div class="text-[10px] tracking-[0.16em] uppercase text-[#8f877c] truncate">Tsukishiro Akito</div>
+            </div>
+          </button>
+
+          <button type="button" data-char="shuugo" class="char-tab flex items-center gap-3.5 py-4 px-3 border-b-2 border-transparent text-left text-[#8f877c] hover:text-[#f3eee5] transition">
+            <img id="tabShuugoImg" alt="聖良 修吾" class="w-10 h-10 object-cover object-top border hairline-dark shrink-0" />
+            <div class="min-w-0">
+              <div class="font-mincho text-sm sm:text-base truncate">聖良 修吾</div>
+              <div class="text-[10px] tracking-[0.16em] uppercase text-[#8f877c] truncate">Sera Shugo</div>
+            </div>
+          </button>
+
+          <button type="button" data-char="kyou" class="char-tab flex items-center gap-3.5 py-4 px-3 border-b-2 border-transparent text-left text-[#8f877c] hover:text-[#f3eee5] transition">
+            <img id="tabKyouImg" alt="月宮 響" class="w-10 h-10 object-cover object-top border hairline-dark shrink-0" />
+            <div class="min-w-0">
+              <div class="font-mincho text-sm sm:text-base truncate">月宮 響</div>
+              <div class="text-[10px] tracking-[0.16em] uppercase text-[#8f877c] truncate">Tsukimiya Kyou</div>
+            </div>
+          </button>
+
+          <button type="button" data-char="pierrot" class="char-tab flex items-center gap-3.5 py-4 px-3 border-b-2 border-transparent text-left text-[#8f877c] hover:text-[#f3eee5] transition">
+            <div class="w-10 h-10 border hairline-dark bg-[#161414] flex items-center justify-center font-mincho text-sm text-[#a38859] shrink-0">?</div>
+            <div class="min-w-0">
+              <div class="font-mincho text-sm sm:text-base truncate">ピエロ</div>
+              <div class="text-[10px] tracking-[0.16em] uppercase text-[#8f877c] truncate">Pierrot</div>
+            </div>
+          </button>
+        </div>
+
+        <!-- Character Dossier Layout -->
+        <div id="charDetailPanel" class="grid md:grid-cols-12 gap-8 lg:gap-12 items-start">
+          <!-- Left: Portrait + Vertical Japanese Wish Strip -->
+          <div class="md:col-span-5 flex items-stretch gap-4">
+            <div id="charCrestFrame" class="relative flex-1 aspect-[3/4] border hairline-dark bg-[#151313] overflow-hidden">
+              <img id="charPortraitImg" alt="Official Character Portrait" class="w-full h-full object-cover object-top" />
+              <div id="charMysteryOverlay" class="hidden absolute inset-0 flex-col items-center justify-center p-6 text-center space-y-3 bg-[#141212]">
+                <span class="font-mincho text-5xl text-[#a38859]/70">?</span>
+                <span class="text-[10px] tracking-[0.28em] uppercase text-[#8f877c]">Secret Figure</span>
+              </div>
+              <span id="charArcana" class="absolute top-3 left-3 text-[10px] font-mono tracking-[0.22em] bg-[#0e0d0d]/85 text-[#e6ded0] px-2 py-0.5 border hairline-dark">NO. 01</span>
+            </div>
+
+            <!-- Vertical Japanese Wish Banner (Iconic Official VN Detail) -->
+            <div class="hidden sm:flex flex-col items-center justify-between py-4 px-2.5 bg-[#161414] border hairline-dark">
+              <span class="text-[10px] tracking-[0.2em] text-[#b8252c] writing-vertical font-mincho">願い</span>
+              <p id="charWishVertical" class="writing-vertical font-mincho text-sm tracking-[0.26em] text-[#f3eee5] py-2"></p>
+              <span id="charKanjiBig" class="font-mincho text-xs text-[#a38859]">秋</span>
+            </div>
+          </div>
+
+          <!-- Right: Editorial Bio & Specs -->
+          <div class="md:col-span-7 space-y-7 pt-1">
+            <div class="space-y-2">
+              <div class="flex flex-wrap items-center gap-3 text-[11px] tracking-[0.2em] uppercase">
+                <span id="charRoleBadge" class="text-[#b8252c] font-semibold"></span>
+                <span id="charCvBadge" class="hidden text-[#a38859]"></span>
+              </div>
+              <h3 id="charDisplayName" class="font-mincho text-3xl sm:text-4xl text-[#f3eee5] tracking-wide"></h3>
+              <p id="charSubName" class="text-xs tracking-[0.26em] uppercase text-[#8f877c]"></p>
+            </div>
+
+            <!-- Localized Wish Quote -->
+            <div class="border-l-2 border-[#b8252c] pl-4 py-0.5">
+              <div class="text-[10px] tracking-[0.24em] uppercase text-[#a38859]" data-i18n="stat_wish">WISH / 願い</div>
+              <p id="charWish" class="font-mincho text-lg text-[#f3eee5] mt-1"></p>
+            </div>
+
+            <!-- Official Bio -->
+            <p id="charBio" class="text-sm sm:text-[15px] text-[#c7bfb4] leading-[1.95]"></p>
+
+            <!-- Minimalist Spec Table -->
+            <dl class="grid grid-cols-3 gap-4 py-5 border-y hairline-dark text-sm">
+              <div>
+                <dt class="text-[10px] tracking-[0.22em] uppercase text-[#8f877c]" data-i18n="stat_birthday">Birthday</dt>
+                <dd id="charBirthday" class="font-mincho text-[#f3eee5] mt-1"></dd>
+              </div>
+              <div>
+                <dt class="text-[10px] tracking-[0.22em] uppercase text-[#8f877c]" data-i18n="stat_height">Height</dt>
+                <dd id="charHeight" class="font-mincho text-[#f3eee5] mt-1"></dd>
+              </div>
+              <div>
+                <dt class="text-[10px] tracking-[0.22em] uppercase text-[#8f877c]" data-i18n="stat_media">Appearances</dt>
+                <dd id="charMedia" class="text-xs sm:text-sm text-[#e6ded0] mt-1"></dd>
+              </div>
+            </dl>
+
+            <div class="flex flex-wrap items-center justify-between gap-4">
+              <div id="charTraits" class="flex flex-wrap gap-x-4 gap-y-1 text-xs text-[#9c9489]"></div>
+
+              <button type="button" id="openCharSheetBtn" class="text-xs tracking-[0.14em] uppercase px-4 py-2.5 border border-[#f3eee5]/30 hover:border-[#b8252c] hover:bg-[#b8252c] text-[#f3eee5] transition">
+                <span data-i18n="btn_view_sheet">공식 프로필 시트 보기</span> ↗
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MEDIA MIX: Antique Washi Catalog Section -->
+    <section id="mediamix" class="bg-washi py-24 sm:py-28 border-t hairline-light">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <!-- Editorial Spread Header with Comic KV -->
+        <div class="grid lg:grid-cols-12 gap-10 items-center pb-12 border-b hairline-light mb-10">
+          <div class="lg:col-span-6 space-y-4">
+            <p class="text-[11px] tracking-[0.3em] uppercase text-[#b8252c] font-semibold">III — Media Mix &amp; Archive</p>
+            <h2 data-i18n="media_heading" class="font-mincho text-3xl sm:text-4xl text-[#1a1716] tracking-wide">
+              확장되는 공백기담 유니버스
+            </h2>
+            <p data-i18n="media_sub" class="text-sm sm:text-[15px] text-[#645c54] leading-[1.85]">
+              모바일 비주얼 노벨을 원점으로 PC 패키지, 루트별 해피엔딩 후일담 보이스 드라마, 그리고 공식 코믹스까지 하나의 세계관이 다채로운 매체로 전개되고 있습니다.
+            </p>
+          </div>
+          <div class="lg:col-span-6">
+            <button type="button" id="comicKvTriggerBtn" class="group relative w-full block border hairline-light bg-[#1a1716] overflow-hidden text-left">
+              <img id="mediaComicKvImg" alt="空白奇譚 Official Comic Edition Key Visual" class="w-full h-52 sm:h-60 object-cover group-hover:scale-[1.03] transition duration-700" />
+              <div class="absolute bottom-0 inset-x-0 px-4 py-2.5 bg-gradient-to-t from-[#0e0d0d]/85 to-transparent flex items-center justify-between text-[11px] text-[#f3eee5]">
+                <span class="tracking-[0.16em] uppercase">Official Comic Edition KV</span>
+                <span>↗</span>
+              </div>
+            </button>
+          </div>
+        </div>
+
+        <!-- Minimalist Filter Tabs -->
+        <div class="flex flex-wrap items-center justify-between gap-4 mb-8">
+          <div class="flex flex-wrap items-center gap-6 text-xs tracking-[0.16em] uppercase" role="group" aria-label="Media category filter">
+            <button type="button" data-filter="all" class="filter-btn pb-1.5 border-b-2 border-transparent text-[#645c54] hover:text-[#1a1716] transition"></button>
+            <button type="button" data-filter="game" class="filter-btn pb-1.5 border-b-2 border-transparent text-[#645c54] hover:text-[#1a1716] transition"></button>
+            <button type="button" data-filter="voice" class="filter-btn pb-1.5 border-b-2 border-transparent text-[#645c54] hover:text-[#1a1716] transition"></button>
+            <button type="button" data-filter="comic" class="filter-btn pb-1.5 border-b-2 border-transparent text-[#645c54] hover:text-[#1a1716] transition"></button>
+          </div>
+          <div id="mediaCountText" class="text-xs font-mono text-[#645c54]"></div>
+        </div>
+
+        <!-- Architectural Publication Grid -->
+        <div id="mediaGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+        <!-- Chronology Strip -->
+        <div class="mt-16 pt-10 border-t hairline-light">
+          <h3 data-i18n="timeline_heading" class="text-[11px] tracking-[0.28em] uppercase text-[#645c54] mb-6">IP Chronology</h3>
+          <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div class="space-y-1.5">
+              <div class="text-xs font-mono text-[#b8252c]">2022.12</div>
+              <div data-i18n="tl1_title" class="font-mincho text-base font-bold text-[#1a1716]">모바일 앱 출시</div>
+              <p data-i18n="tl1_desc" class="text-xs text-[#645c54] leading-relaxed">iOS / Android 글로벌 21개 언어 출시, 일본 App Store 평점 4.5 달성.</p>
+            </div>
+            <div class="space-y-1.5">
+              <div class="text-xs font-mono text-[#b8252c]">2023.10</div>
+              <div data-i18n="tl2_title" class="font-mincho text-base font-bold text-[#1a1716]">PC판 &amp; 보이스 드라마</div>
+              <p data-i18n="tl2_desc" class="text-xs text-[#645c54] leading-relaxed">DLsite PC판(RJ01114647) 및 쿄·슈고 해피엔드 후일담 보이스 발매.</p>
+            </div>
+            <div class="space-y-1.5">
+              <div class="text-xs font-mono text-[#b8252c]">2024.11</div>
+              <div data-i18n="tl3_title" class="font-mincho text-base font-bold text-[#1a1716]">공식 코믹스 발매</div>
+              <p data-i18n="tl3_desc" class="text-xs text-[#645c54] leading-relaxed">『空白奇譚 〜生なる走馬燈〜』 코믹판(쿄 편, 작화 마메타로스) 전개.</p>
+            </div>
+            <div class="space-y-1.5">
+              <div class="text-xs font-mono text-[#b8252c]">NEXT</div>
+              <div data-i18n="tl4_title" class="font-mincho text-base font-bold text-[#1a1716]">STOVE &amp; 글로벌 IP 확장</div>
+              <p data-i18n="tl4_desc" class="text-xs text-[#645c54] leading-relaxed">STOVE PC 출시 예정 및 굿즈·현지화·추가 미디어 믹스 파트너십.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPEC & CREDITS: Deep Sumi Footer Stage -->
+    <section id="spec" class="bg-sumi py-24 border-t hairline-dark">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <div class="pb-8 border-b hairline-dark mb-12">
+          <p class="text-[11px] tracking-[0.3em] uppercase text-[#a38859] mb-2">IV — Information &amp; Credits</p>
+          <h2 data-i18n="spec_heading" class="font-mincho text-3xl sm:text-4xl text-[#f3eee5] tracking-wide">
+            작품 정보 및 제작진
+          </h2>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-12">
+          <div>
+            <h3 data-i18n="spec_info_title" class="text-xs tracking-[0.24em] uppercase text-[#a38859] mb-5">Specifications</h3>
+            <dl class="divide-y divide-[#f3eee5]/10 text-sm">
+              <div class="py-3 flex justify-between gap-4">
+                <dt class="text-[#8f877c]" data-i18n="spec_title_k">작품명</dt>
+                <dd class="text-right font-mincho text-[#f3eee5]">空白奇譚 〜生なる走馬燈〜</dd>
+              </div>
+              <div class="py-3 flex justify-between gap-4">
+                <dt class="text-[#8f877c]" data-i18n="spec_en_k">영문명</dt>
+                <dd class="text-right text-[#f3eee5]">Blank Page ~Endless Tales~</dd>
+              </div>
+              <div class="py-3 flex justify-between gap-4">
+                <dt class="text-[#8f877c]" data-i18n="spec_genre_k">장르</dt>
+                <dd class="text-right text-[#f3eee5]" data-i18n="spec_genre_v">BL / 여성향 스토리 비주얼 노벨 (ADV)</dd>
+              </div>
+              <div class="py-3 flex justify-between gap-4">
+                <dt class="text-[#8f877c]" data-i18n="spec_plat_k">플랫폼</dt>
+                <dd class="text-right text-[#f3eee5]">iOS / Android / Windows PC</dd>
+              </div>
+              <div class="py-3 flex justify-between gap-4">
+                <dt class="text-[#8f877c]" data-i18n="spec_age_k">연령 등급</dt>
+                <dd class="text-right text-[#f3eee5]">18+ (App Store · DLsite) / 16+ (STOVE)</dd>
+              </div>
+              <div class="py-3 flex justify-between gap-4">
+                <dt class="text-[#8f877c]" data-i18n="spec_lang_k">지원 언어</dt>
+                <dd class="text-right text-[#f3eee5]" data-i18n="spec_lang_v">일본어, 한국어, 영어 외 총 21개 언어</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="flex flex-col justify-between space-y-8">
+            <div>
+              <h3 data-i18n="spec_staff_title" class="text-xs tracking-[0.24em] uppercase text-[#a38859] mb-5">Staff &amp; Credits</h3>
+              <dl class="divide-y divide-[#f3eee5]/10 text-sm">
+                <div class="py-3 flex justify-between gap-4">
+                  <dt class="text-[#8f877c]" data-i18n="staff_dev_k">개발 · 퍼블리싱</dt>
+                  <dd class="text-right text-[#f3eee5]">COMINO Inc. / INTEREST LLC.</dd>
+                </div>
+                <div class="py-3 flex justify-between gap-4">
+                  <dt class="text-[#8f877c]" data-i18n="staff_scenario_k">시나리오</dt>
+                  <dd class="text-right text-[#f3eee5]">蔦屋育 (Tsutaya Iku)</dd>
+                </div>
+                <div class="py-3 flex justify-between gap-4">
+                  <dt class="text-[#8f877c]" data-i18n="staff_char_k">캐릭터 디자인 · 키 비주얼</dt>
+                  <dd class="text-right text-[#f3eee5]">asua</dd>
+                </div>
+                <div class="py-3 flex justify-between gap-4">
+                  <dt class="text-[#8f877c]" data-i18n="staff_gfx_k">기타 그래픽</dt>
+                  <dd class="text-right text-[#f3eee5]">COMINO Team</dd>
+                </div>
+                <div class="py-3 flex justify-between gap-4">
+                  <dt class="text-[#8f877c]" data-i18n="staff_media_k">코믹 · 보이스 일러스트</dt>
+                  <dd class="text-right text-[#f3eee5]">まめタロス (Mametaros)</dd>
+                </div>
+              </dl>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-between gap-4 pt-4 border-t hairline-dark">
+              <a href="https://www.comino.app/blyuristory" target="_blank" rel="noopener noreferrer" class="text-xs tracking-[0.16em] uppercase text-[#a38859] hover:text-[#f3eee5] transition">
+                ComiNo Official Portal ↗
+              </a>
+              <button type="button" id="footerInquiryBtn" class="text-xs tracking-[0.16em] uppercase px-4 py-2.5 border border-[#b8252c] bg-[#b8252c] hover:bg-[#9c1d23] text-[#f3eee5] transition">
+                <span data-i18n="cta_license">라이선스 · IP 협업 문의</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-[#090808] border-t hairline-dark py-10">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] tracking-[0.14em] text-[#7a736a]">
+      <div class="text-center sm:text-left space-y-1">
+        <div class="font-mincho text-xs text-[#cfc6b8] tracking-[0.2em]">空白奇譚 〜生なる走馬燈〜</div>
+        <div>© Interest LLC. &amp; COMINO Inc. All Rights Reserved.</div>
+      </div>
+      <button type="button" id="copyEmailBtn" class="hover:text-[#f3eee5] transition">
+        info@comino.co.jp (Copy)
+      </button>
+    </div>
+  </footer>
+
+  <!-- IP Licensing Modal -->
+  <div id="inquiryModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="bg-[#141212] border border-[#f3eee5]/20 max-w-lg w-full p-7 space-y-6 shadow-2xl">
+      <div class="flex items-start justify-between gap-4 border-b hairline-dark pb-4">
+        <div>
+          <p class="text-[10px] tracking-[0.26em] uppercase text-[#a38859]">IP Business &amp; Licensing</p>
+          <h3 id="modalTitle" data-i18n="modal_title" class="font-mincho text-2xl text-[#f3eee5] mt-1">IP 제휴 및 라이선스 문의</h3>
+        </div>
+        <button type="button" id="closeInquiryBtn" class="text-[#8f877c] hover:text-[#f3eee5] text-lg leading-none px-1" aria-label="Close modal">×</button>
+      </div>
+
+      <form id="inquiryForm" class="space-y-4" novalidate>
+        <div>
+          <label for="inquiryType" data-i18n="modal_type_label" class="block text-[11px] tracking-widest uppercase text-[#a38859] mb-1.5">문의 분야</label>
+          <select id="inquiryType" class="w-full bg-[#0e0d0d] border border-[#f3eee5]/20 px-3.5 py-2.5 text-sm text-[#f3eee5] focus:outline-none focus:border-[#b8252c]">
+            <option value="merch">Goods / MD 라이선스</option>
+            <option value="localization">글로벌 퍼블리싱 / 현지화</option>
+            <option value="media">웹툰 · 코믹스 · 보이스 드라마 확장</option>
+            <option value="press">언론 · 미디어 취재</option>
+          </select>
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-3">
+          <div>
+            <label for="inquiryName" data-i18n="modal_name_label" class="block text-[11px] tracking-widest uppercase text-[#a38859] mb-1.5">담당자명 / 소속</label>
+            <input id="inquiryName" type="text" required placeholder="COMINO Partner" class="w-full bg-[#0e0d0d] border border-[#f3eee5]/20 px-3.5 py-2.5 text-sm text-[#f3eee5] placeholder-[#5e5851] focus:outline-none focus:border-[#b8252c]" />
+          </div>
+          <div>
+            <label for="inquiryEmail" data-i18n="modal_email_label" class="block text-[11px] tracking-widest uppercase text-[#a38859] mb-1.5">회신 이메일</label>
+            <input id="inquiryEmail" type="email" required placeholder="partner@company.com" class="w-full bg-[#0e0d0d] border border-[#f3eee5]/20 px-3.5 py-2.5 text-sm text-[#f3eee5] placeholder-[#5e5851] focus:outline-none focus:border-[#b8252c]" />
+          </div>
+        </div>
+
+        <div>
+          <label for="inquiryMessage" data-i18n="modal_msg_label" class="block text-[11px] tracking-widest uppercase text-[#a38859] mb-1.5">제안 내용</label>
+          <textarea id="inquiryMessage" rows="3" required placeholder="IP 협업 및 라이선스 제안 내용을 입력해 주세요." class="w-full bg-[#0e0d0d] border border-[#f3eee5]/20 px-3.5 py-2.5 text-sm text-[#f3eee5] placeholder-[#5e5851] focus:outline-none focus:border-[#b8252c]"></textarea>
+        </div>
+
+        <p id="formError" class="hidden text-xs text-[#e05a61]"></p>
+
+        <div class="flex flex-wrap items-center justify-between gap-3 pt-2">
+          <a href="mailto:info@comino.co.jp?subject=Kuuhaku%20Kitan%20IP%20Inquiry" class="text-xs text-[#a38859] hover:text-[#f3eee5] transition">
+            info@comino.co.jp
+          </a>
+          <button type="submit" class="px-5 py-2.5 bg-[#b8252c] hover:bg-[#9c1d23] text-[#f3eee5] text-xs tracking-[0.16em] uppercase transition">
+            <span data-i18n="modal_submit">문의 초안 접수</span>
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Universal Lightbox Modal -->
+  <div id="kvModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/90 backdrop-blur-sm" role="dialog" aria-modal="true" aria-label="Artwork preview">
+    <div class="relative max-w-4xl w-full">
+      <div class="flex items-center justify-between gap-3 mb-3">
+        <span id="lightboxTitle" class="text-xs tracking-[0.16em] uppercase text-[#e6ded0] truncate">空白奇譚 Official Artwork</span>
+        <button type="button" id="closeKvModalBtn" class="text-xs tracking-[0.2em] uppercase text-[#e6ded0] hover:text-white border border-[#f3eee5]/30 px-3 py-1 transition">
+          Close ×
+        </button>
+      </div>
+      <div class="border border-[#f3eee5]/20 bg-[#0e0d0d]">
+        <img id="lightboxImg" alt="Official Artwork Full" class="w-full h-auto max-h-[82vh] object-contain mx-auto" />
+      </div>
+    </div>
+  </div>
+
+  <!-- Minimal Toast -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden items-center gap-3 px-5 py-3 bg-[#141212] border border-[#b8252c] text-xs tracking-wide text-[#f3eee5] shadow-2xl">
+    <span class="w-1.5 h-1.5 bg-[#b8252c]"></span>
+    <span id="toastText"></span>
+  </div>
+
+  <script>
+    (function () {
+      // Single source of truth for all inlined official assets (keeps HTML compact)
+      const assets = {
+        kvClean: "./assets/kv_clean.jpg",
+        kvBanner: "./assets/kv_banner.jpg",
+        cgCollage: "./assets/cg_collage.jpg",
+        comicKv: "./assets/comic_kv.jpg",
+        ssAkito: "./assets/ss_akito.jpg",
+        ssShuugo: "./assets/ss_shuugo.jpg",
+        ssKyou: "./assets/ss_kyou.jpg",
+        akitoAvatar: "./assets/akito_avatar.jpg",
+        shuugoAvatar: "./assets/shuugo_avatar.jpg",
+        kyouAvatar: "./assets/kyou_avatar.jpg",
+        akitoPortrait: "./assets/akito_portrait.jpg",
+        shuugoPortrait: "./assets/shuugo_portrait.jpg",
+        kyouPortrait: "./assets/kyou_portrait.jpg",
+        akitoSheet: "./assets/akito_sheet.jpg",
+        shuugoSheet: "./assets/shuugo_sheet.jpg",
+        kyouSheet: "./assets/kyou_sheet.jpg"
+      };
+
+      const i18n = {
+        ko: {
+          nav_story: "Story",
+          nav_characters: "Characters",
+          nav_mediamix: "Media Mix",
+          nav_spec: "Spec",
+          nav_inquiry: "IP Inquiry",
+          hero_subtitle: "생생한 주마등 — 生なる走馬燈",
+          hero_tagline: "그 “공백” 속에, 분명 진실이 있다――",
+          hero_lead: "지루한 나날을 보내던 주인공이 우연히 들른 고서점에서 발견한 한 권의 책. 궁금함에 페이지를 넘긴 순간 의식을 잃고, 눈을 뜬 곳은 낯설고도 그리운 학원이었다. 당신은 어떤 선택을 내릴 것인가.",
+          hero_meta_lang: "21개 언어 · 이중 자막",
+          cta_appstore: "App Store (iOS)",
+          cta_dlsite: "DLsite PC (RJ01114647)",
+          cta_explore_ip: "Media Mix ↓",
+          kv_caption: "Official Key Visual — asua",
+          kv_btn_clean: "01 / 클린 원화",
+          kv_btn_banner: "02 / 로고 배너",
+          story_heading: "백지의 책이 여는 주마등의 기록",
+          story_sub: "괴이에 휘말린 소년들과 전 페이지가 백지인 책 『〇〇〇의 이야기』. 선택지에 따라 운명이 갈라지는 멀티 엔딩 비주얼 노벨.",
+          world_caption: "공식 이벤트 CG",
+          ss_heading: "공식 인게임 스크린샷",
+          ss_hint: "클릭 시 원본 확대",
+          pillar1_title: "백지의 책",
+          pillar1_desc: "고서점에서 펼친 전 페이지 백지의 책 『〇〇〇의 이야기』와 함께 시작되는 괴이.",
+          pillar2_title: "분기되는 선택",
+          pillar2_desc: "탭으로 몰입하는 서사와 선택에 따라 해피·배드 엔딩으로 갈리는 멀티 엔딩 구조.",
+          pillar3_title: "이중 언어 자막",
+          pillar3_desc: "21개 언어를 지원하며 두 언어를 동시에 표시해 감상하는 글로벌 노벨 시스템.",
+          dual_title: "이중 자막 노벨 체험",
+          dual_next: "다음 페이지",
+          char_heading: "등장인물",
+          char_sub: "괴이에 휘말린 주역 3인과 수수께끼의 인물. (Character Design: asua)",
+          stat_wish: "소원 / 願い",
+          stat_birthday: "생일",
+          stat_height: "신장",
+          stat_media: "출연 미디어",
+          btn_view_sheet: "공식 프로필 시트",
+          media_heading: "확장되는 공백기담 유니버스",
+          media_sub: "모바일 비주얼 노벨을 원점으로 PC 패키지, 루트별 해피엔딩 후일담 보이스 드라마, 그리고 공식 코믹스까지 하나의 세계관이 다채로운 매체로 전개되고 있습니다.",
+          filter_all: "전체",
+          filter_game: "게임",
+          filter_voice: "보이스 드라마",
+          filter_comic: "코믹스",
+          media_count: "{n} WORKS",
+          media_open_store: "Store",
+          timeline_heading: "IP 전개 연표",
+          tl1_title: "모바일 앱 출시",
+          tl1_desc: "iOS / Android 글로벌 21개 언어 출시, 일본 App Store 평점 4.5 달성.",
+          tl2_title: "PC판 & 보이스 드라마",
+          tl2_desc: "DLsite PC판(RJ01114647) 및 쿄·슈고 해피엔드 후일담 보이스 발매.",
+          tl3_title: "공식 코믹스 발매",
+          tl3_desc: "『空白奇譚 〜生なる走馬燈〜』 코믹판(쿄 편, 작화 마메타로스) 전개.",
+          tl4_title: "STOVE & 글로벌 IP 확장",
+          tl4_desc: "STOVE PC 출시 예정 및 굿즈·현지화·추가 미디어 믹스 파트너십.",
+          spec_heading: "작품 정보 및 제작진",
+          spec_info_title: "기본 사양",
+          spec_title_k: "작품명",
+          spec_en_k: "영문명",
+          spec_genre_k: "장르",
+          spec_genre_v: "BL / 여성향 스토리 비주얼 노벨 (ADV)",
+          spec_plat_k: "플랫폼",
+          spec_age_k: "연령 등급",
+          spec_lang_k: "지원 언어",
+          spec_lang_v: "일본어, 한국어, 영어 외 총 21개 언어",
+          spec_staff_title: "제작진",
+          staff_dev_k: "개발 · 퍼블리싱",
+          staff_scenario_k: "시나리오",
+          staff_char_k: "캐릭터 디자인 · 키 비주얼",
+          staff_gfx_k: "기타 그래픽",
+          staff_media_k: "코믹 · 보이스 일러스트",
+          cta_license: "라이선스 · IP 협업 문의",
+          modal_title: "IP 제휴 및 라이선스 문의",
+          modal_type_label: "문의 분야",
+          modal_name_label: "담당자명 / 소속",
+          modal_email_label: "회신 이메일",
+          modal_msg_label: "제안 내용",
+          modal_submit: "문의 초안 접수",
+          toast_copied: "이메일 주소(info@comino.co.jp)가 복사되었습니다.",
+          toast_submitted: "문의 초안이 기록되었습니다. 실제 발송은 info@comino.co.jp로 진행해 주세요.",
+          form_err: "담당자명, 유효한 이메일, 제안 내용을 모두 입력해 주세요."
+        },
+        ja: {
+          nav_story: "Story",
+          nav_characters: "Characters",
+          nav_mediamix: "Media Mix",
+          nav_spec: "Spec",
+          nav_inquiry: "IP Inquiry",
+          hero_subtitle: "生なる走馬燈",
+          hero_tagline: "その“空白”に、きっと、真実がある――",
+          hero_lead: "退屈な日々を過ごしていた主人公は、立ち寄った古書店である本を見つける。内容が気になりページを捲ると、主人公はその場で意識を失う…目覚めた先は… あなたはどっちを「選択」する？",
+          hero_meta_lang: "21言語対応・二言語同時字幕",
+          cta_appstore: "App Store (iOS)",
+          cta_dlsite: "DLsite PC版 (RJ01114647)",
+          cta_explore_ip: "Media Mix ↓",
+          kv_caption: "Official Key Visual — asua",
+          kv_btn_clean: "01 / クリーン原画",
+          kv_btn_banner: "02 / ロゴ入り",
+          story_heading: "空白の本が紡ぐ、生なる走馬燈",
+          story_sub: "怪異に巻き込まれた少年たちと全頁白紙の本『〇〇〇の物語』。選択で運命が分岐するビジュアルノベル。",
+          world_caption: "公式イベントCG",
+          ss_heading: "ゲーム画面スクリーンショット",
+          ss_hint: "クリックで拡大表示",
+          pillar1_title: "全頁白紙の本",
+          pillar1_desc: "古書店で手にした白紙の本『〇〇〇の物語』から始まる学園怪異ミステリー。",
+          pillar2_title: "選択で変わる結末",
+          pillar2_desc: "タップで進む読み応えのあるシナリオと、選択肢で分岐するマルチエンディング。",
+          pillar3_title: "二言語同時字幕",
+          pillar3_desc: "日本語を含む21言語に対応。二つの言語を同時に表示しながら物語を楽しめます。",
+          dual_title: "二言語字幕プレビュー",
+          dual_next: "次の頁へ",
+          char_heading: "登場キャラクター",
+          char_sub: "怪異に巻き込まれたメイン3名と謎の人物。（キャラクターデザイン：asua）",
+          stat_wish: "願い / WISH",
+          stat_birthday: "誕生日",
+          stat_height: "身長",
+          stat_media: "関連展開",
+          btn_view_sheet: "公式紹介シート",
+          media_heading: "広がる『空白奇譚』ユニバース",
+          media_sub: "スマホアプリ版を原点に、PC版、ハッピーエンド後の後日談を描いた音声作品、そしてコミック化へと多角的に展開しています。",
+          filter_all: "すべて",
+          filter_game: "ゲーム",
+          filter_voice: "ボイス作品",
+          filter_comic: "コミック",
+          media_count: "{n} WORKS",
+          media_open_store: "Store",
+          timeline_heading: "IP展開年表",
+          tl1_title: "スマホアプリ配信開始",
+          tl1_desc: "iOS / Android向けに21言語で展開。日本App Store評価★4.5を獲得。",
+          tl2_title: "PC版＆ボイス作品展開",
+          tl2_desc: "DLsite PC版(RJ01114647)および響秋編・修秋編の後日談ボイスを発売。",
+          tl3_title: "公式コミック発売",
+          tl3_desc: "『空白奇譚 〜生なる走馬燈〜』コミック版（響編・作画まめタロス）をリリース。",
+          tl4_title: "STOVE ＆ グローバル展開",
+          tl4_desc: "STOVE PC配信予定に加え、グッズ化・多言語展開・メディアミックスを推進。",
+          spec_heading: "作品情報・クレジット",
+          spec_info_title: "基本スペック",
+          spec_title_k: "タイトル",
+          spec_en_k: "英題",
+          spec_genre_k: "ジャンル",
+          spec_genre_v: "BL・女性向けストーリービジュアルノベル（ADV）",
+          spec_plat_k: "プラットフォーム",
+          spec_age_k: "年齢制限",
+          spec_lang_k: "対応言語",
+          spec_lang_v: "日本語ほか全21言語（二言語字幕）",
+          spec_staff_title: "スタッフ",
+          staff_dev_k: "開発・販売",
+          staff_scenario_k: "シナリオ",
+          staff_char_k: "キャラデザ・キービジュアル",
+          staff_gfx_k: "その他グラフィック",
+          staff_media_k: "コミック・音声イラスト",
+          cta_license: "ライセンス・IP協業のお問い合わせ",
+          modal_title: "IP提携・ライセンスお問い合わせ",
+          modal_type_label: "お問い合わせ種別",
+          modal_name_label: "ご担当者名・貴社名",
+          modal_email_label: "メールアドレス",
+          modal_msg_label: "ご相談内容",
+          modal_submit: "下書きを保存",
+          toast_copied: "メールアドレス（info@comino.co.jp）をコピーしました。",
+          toast_submitted: "お問い合わせ内容を一時保存しました。送信は info@comino.co.jp までお願いします。",
+          form_err: "お名前、有効なメールアドレス、ご相談内容をご入力ください。"
+        },
+        en: {
+          nav_story: "Story",
+          nav_characters: "Characters",
+          nav_mediamix: "Media Mix",
+          nav_spec: "Spec",
+          nav_inquiry: "IP Inquiry",
+          hero_subtitle: "Endless Tales — 生なる走馬燈",
+          hero_tagline: "Within that 'Blank', surely lies the truth—",
+          hero_lead: "Passing dull days, the protagonist discovers a mysterious book in an antique bookstore. Turning a single page, he loses consciousness—and awakens inside a nostalgic yet enigmatic academy. Which path will you choose?",
+          hero_meta_lang: "21 Languages · Dual Subtitles",
+          cta_appstore: "App Store (iOS)",
+          cta_dlsite: "DLsite PC (RJ01114647)",
+          cta_explore_ip: "Media Mix ↓",
+          kv_caption: "Official Key Visual — asua",
+          kv_btn_clean: "01 / Original Art",
+          kv_btn_banner: "02 / Title Banner",
+          story_heading: "A Revolving Lantern Opened by a Blank Page",
+          story_sub: "Boys entangled in an anomaly and an all-blank book titled 'The Story of ___'. A choice-driven BL visual novel.",
+          world_caption: "Official Event CG",
+          ss_heading: "Official In-Game Screenshots",
+          ss_hint: "Click to view full size",
+          pillar1_title: "The All-Blank Book",
+          pillar1_desc: "A mysterious volume titled 'The Story of ___' pulls the protagonist into an academy anomaly.",
+          pillar2_title: "Branching Choices",
+          pillar2_desc: "Tap-driven visual novel pacing with choices leading to distinct Happy and Bad endings.",
+          pillar3_title: "Dual-Language Subtitles",
+          pillar3_desc: "Supports 21 languages on iOS with simultaneous dual-language display.",
+          dual_title: "Dual-Subtitle Excerpt",
+          dual_next: "Next Page",
+          char_heading: "Characters",
+          char_sub: "Three main leads caught in the anomaly and an enigmatic figure. (Character Design: asua)",
+          stat_wish: "WISH / 願い",
+          stat_birthday: "Birthday",
+          stat_height: "Height",
+          stat_media: "Appearances",
+          btn_view_sheet: "Official Profile Sheet",
+          media_heading: "The Expanding Blank Page Universe",
+          media_sub: "From mobile visual novel to PC editions, voiced after-story audio dramas, and an official comic adaptation.",
+          filter_all: "All",
+          filter_game: "Games",
+          filter_voice: "Voice Drama",
+          filter_comic: "Comic",
+          media_count: "{n} WORKS",
+          media_open_store: "Store",
+          timeline_heading: "IP Chronology",
+          tl1_title: "Mobile Launch",
+          tl1_desc: "Released on iOS & Android in 21 languages, achieving a 4.5★ rating across 3,108 JP reviews.",
+          tl2_title: "PC Ver. & Voice Dramas",
+          tl2_desc: "DLsite PC Edition (RJ01114647) alongside Kyou & Shugo Happy End voiced after-stories.",
+          tl3_title: "Official Comic Adaptation",
+          tl3_desc: "Comic adaptation of the Kyou route illustrated by Mametaros released in Nov 2024.",
+          tl4_title: "STOVE & Global IP Growth",
+          tl4_desc: "Upcoming STOVE PC release plus merchandise, localization, and cross-media partnerships.",
+          spec_heading: "Specifications & Credits",
+          spec_info_title: "Title Specifications",
+          spec_title_k: "Original Title",
+          spec_en_k: "English Title",
+          spec_genre_k: "Genre",
+          spec_genre_v: "BL / Story Visual Novel (ADV)",
+          spec_plat_k: "Platforms",
+          spec_age_k: "Age Rating",
+          spec_lang_k: "Languages",
+          spec_lang_v: "Japanese + 20 languages",
+          spec_staff_title: "Credits",
+          staff_dev_k: "Developer / Publisher",
+          staff_scenario_k: "Scenario",
+          staff_char_k: "Character Design & Key Visual",
+          staff_gfx_k: "Additional Graphics",
+          staff_media_k: "Comic & Audio Illustration",
+          cta_license: "IP Licensing & Partnership",
+          modal_title: "IP Licensing & Business Inquiry",
+          modal_type_label: "Inquiry Category",
+          modal_name_label: "Name / Organization",
+          modal_email_label: "Reply Email",
+          modal_msg_label: "Proposal Details",
+          modal_submit: "Save Inquiry Draft",
+          toast_copied: "Copied email address: info@comino.co.jp",
+          toast_submitted: "Draft recorded locally. Please send directly to info@comino.co.jp to connect.",
+          form_err: "Please enter your name, a valid email address, and your inquiry details."
+        }
+      };
+
+      const scenes = [
+        {
+          label: "SCENE 01 — ANTIQUE BOOKSTORE",
+          ja: "退屈な日々を過ごしていた主人公は、立ち寄った古書店である本を見つける。",
+          ko: "지루한 나날을 보내던 주인공은 우연히 들른 고서점에서 한 권의 책을 발견한다.",
+          en: "Passing through monotonous days, the protagonist comes across a peculiar book in an antique bookstore."
+        },
+        {
+          label: "SCENE 02 — THE BLANK PAGE",
+          ja: "内容が気になりページを捲ると、主人公はその場で意識を失う…",
+          ko: "내용이 궁금해 페이지를 넘긴 순간, 주인공은 그 자리에서 의식을 잃고 마는데…",
+          en: "Drawn in by curiosity, he turns the page—and immediately loses consciousness on the spot..."
+        },
+        {
+          label: "SCENE 03 — ENDLESS TALES",
+          ja: "その“空白”に、きっと、真実がある――あなたはどっちを「選択」する？",
+          ko: "그 “공백” 속에, 분명 진실이 있다―― 당신은 어느 쪽을 「선택」할 것인가?",
+          en: "Within that 'Blank', surely lies the truth—which fate will you choose?"
+        }
+      ];
+
+      const characters = {
+        akito: {
+          image: assets.akitoPortrait,
+          sheet: assets.akitoSheet,
+          arcana: "NO. 01",
+          kanjiBig: "秋",
+          jpName: "月代 秋斗",
+          romaji: "Tsukishiro Akito",
+          koName: "츠키시로 아키토",
+          birthday: { ko: "4월 1일", ja: "4月1日", en: "April 1" },
+          height: "170 cm",
+          cv: "CV: さめたろう (Voice Drama)",
+          role: { ko: "주인공", ja: "主人公", en: "Protagonist" },
+          media: { ko: "전 작품 출연", ja: "全シリーズ出演", en: "All Titles" },
+          wishVertical: "空っぽの自分を満たしたい。",
+          wish: {
+            ko: "「텅 빈 나를 채우고 싶어.」",
+            ja: "「空っぽの自分を満たしたい。」",
+            en: "\"I want to fill my empty self.\""
+          },
+          bio: {
+            ko: "『空白奇譚』의 주인공. 매우 냉소적인 성격으로 세상에 즐거운 일 따위는 아무것도 없다고 생각하며, 스스로를 '텅 빈 인형'이라 부를 만큼 무욕하다. 어떤 일에도 마음이 흔들리지 않았으나, 함께 괴이에 휘말린 두 사람과 교류하며 서서히 인간다운 감정을 드러낸다. 처음부터 전 페이지가 백지인 책 『〇〇〇의 이야기』를 지니고 있지만, 그것이 무엇을 의미하는지는 알지 못한다.",
+            ja: "『空白奇譚』の主人公。非常に冷めた人間で、世の中には楽しいことなど何もないと思っている。自身も自らを空っぽの人形と表しているほど無欲である。何事に対しても心を動かされることがないが、同じく怪異に巻き込まれた2人と接していくにつれて人間らしい感情を表に出していく。『〇〇〇の物語』という全頁白紙の本を最初から持っているが、それが何を表すのかはわかっていない。",
+            en: "The protagonist of Blank Page. Deeply detached and believing there is nothing enjoyable in the world, he calls himself an 'empty doll.' Though unmoved by everything, interacting with the two others caught in the anomaly gradually awakens his human emotions. From the start, he carries a completely blank book titled 'The Story of ___', unaware of what it signifies."
+          },
+          traits: {
+            ko: ["텅 빈 인형", "백지의 책 소지", "무욕·냉소", "독서가"],
+            ja: ["空っぽの人形", "全頁白紙の本", "無欲・冷めた性格", "読書家"],
+            en: ["Empty Doll", "Blank Book", "Detached", "Avid Reader"]
+          }
+        },
+        shuugo: {
+          image: assets.shuugoPortrait,
+          sheet: assets.shuugoSheet,
+          arcana: "NO. 02",
+          kanjiBig: "修",
+          jpName: "聖良 修吾",
+          romaji: "Sera Shugo",
+          koName: "세라 슈고",
+          birthday: { ko: "12월 25일", ja: "12月25日", en: "December 25" },
+          height: "178 cm",
+          cv: "",
+          role: { ko: "메인 공략 캐릭터 · 학생회장", ja: "メインキャラクター・生徒会長", en: "Main Route · Student Council President" },
+          media: { ko: "본편 · 보이스(修秋編)", ja: "本編・音声(修秋編)", en: "Game · Voice Drama" },
+          wishVertical: "素の自分を受け入れてほしい。",
+          wish: {
+            ko: "「꾸미지 않은 본모습을 받아들여 줬으면 해.」",
+            ja: "「素の自分を受け入れてほしい。」",
+            en: "\"I want you to accept my true self.\""
+          },
+          bio: {
+            ko: "아키토의 선배이자 학생회장. 성적이 우수하고 누구에게나 밝고 상냥해 교내는 물론 이웃 여고 학생들에게도 인기가 높다. 하지만 겉모습과 달리 늘 자신이 정점에 서야 한다는 편향된 집착을 품고 있다. 아키토와 가까워질수록 거짓말을 하지 못하게 되어 본모습을 드러내고 말며, 아키토에게는 종종 거칠고 가혹한 태도를 보이기도 한다.",
+            ja: "秋斗の先輩。生徒会長。成績優秀で誰にでも明るく優しく接することから、校内だけでなく隣の女子高の生徒からも人気が高い。しかし、そんな表面とは一変し、常に自分が天辺でなければならないという偏った考えを持っている。秋斗と接していくにつれ、嘘が吐けなくなっていき素の状態の自分を晒してしまう。秋斗に対しては常に素の自分で対応し、鬼畜な行為をすることもしばしば。",
+            en: "Akito's senior and Student Council President. Academically brilliant and endlessly kind on the surface, he is adored both at school and at the neighboring girls' academy. Beneath that mask lies an obsessive need to always remain at the top. Around Akito, he can no longer lie and exposes his unguarded, ruthless true self."
+          },
+          traits: {
+            ko: ["학생회장", "선배", "이면성", "집착과 본모습"],
+            ja: ["生徒会長", "先輩", "二面性", "素の自分"],
+            en: ["Student Council Pres.", "Senior", "Two-Faced", "Ruthless True Self"]
+          }
+        },
+        kyou: {
+          image: assets.kyouPortrait,
+          sheet: assets.kyouSheet,
+          arcana: "NO. 03",
+          kanjiBig: "響",
+          jpName: "月宮 響",
+          romaji: "Tsukimiya Kyou",
+          koName: "츠키미야 쿄",
+          birthday: { ko: "5월 5일", ja: "5月5日", en: "May 5" },
+          height: "175 cm",
+          cv: "",
+          role: { ko: "메인 공략 캐릭터 · 소꿉친구", ja: "メインキャラクター・幼馴染", en: "Main Route · Childhood Friend" },
+          media: { ko: "본편 · 보이스(響秋編) · 코믹스", ja: "本編・音声(響秋編)・コミック", en: "Game · Voice · Comic" },
+          wishVertical: "秋斗を知りたい。",
+          wish: {
+            ko: "「아키토를 알고 싶어.」",
+            ja: "「秋斗を知りたい。」",
+            en: "\"I want to know Akito.\""
+          },
+          bio: {
+            ko: "아키토와 같은 반 학생이자 소꿉친구. 가볍고 화려한 분위기와 말투가 특징인 쾌활한 청년이다. 스스로를 아키토의 이해자라 말하지만, 실은 아키토에 대해 아무것도 모른다는 사실을 깨닫고 그를 진심으로 알고 싶어 한다. 처음에는 단순한 소꿉친구로 대하지만, 아키토에게 감정이 싹트기 시작하면서 점차 연심을 품게 된다.",
+            ja: "秋斗と同じ組の生徒。幼馴染。チャラチャラとした姿や喋り方などが特徴的な活発な青年。秋斗の理解者だと本人は言うが、実際は秋斗のことを何も知らず、知りたいと思っている。また、何がそんなにもつまらないのか等にも興味を抱いている。秋斗のことは最初はただの幼馴染として接するが、秋斗に感情が芽生え出したところで恋心を抱くようになる。",
+            en: "Akito's classmate and childhood friend—a lively, slightly flashy youth. Though he claims to understand Akito, he realizes he truly knows nothing about him and longs to uncover what makes the world so dull to him. Starting out simply as a childhood friend, he gradually falls in love as Akito's emotions begin to bloom."
+          },
+          traits: {
+            ko: ["같은 반 · 소꿉친구", "쾌활함", "코믹스 주역", "보이스 드라마(響秋編)"],
+            ja: ["幼馴染・同級生", "活発な青年", "コミック主役", "ボイス展開(響秋編)"],
+            en: ["Childhood Friend", "Lively", "Comic Lead", "Voice Drama Lead"]
+          }
+        },
+        pierrot: {
+          image: "",
+          sheet: "",
+          arcana: "NO. 04",
+          kanjiBig: "道",
+          jpName: "ピエロ",
+          romaji: "Pierrot",
+          koName: "피에로",
+          birthday: { ko: "불명", ja: "不明", en: "Unknown" },
+          height: "185 cm",
+          cv: "",
+          role: { ko: "사이드 캐릭터 · 미스터리", ja: "サイドキャラクター", en: "Side Character" },
+          media: { ko: "본편 게임", ja: "本編ゲーム", en: "Main Game" },
+          wishVertical: "？？？",
+          wish: {
+            ko: "「???」",
+            ja: "「???」",
+            en: "\"???\""
+          },
+          bio: {
+            ko: "신장 185cm, 타투가 인상적인 수수께끼의 인물. 기이한 책과 학원을 둘러싼 괴이의 이면에서 독자적인 존재감을 발휘하며 세계관의 미스터리를 깊게 만든다.",
+            ja: "身長185cm、タトゥーが特徴的な謎多きサイドキャラクター。不思議な本と学園をめぐる怪異の裏側で強い存在感を放ち、作品世界のミステリーを深める。",
+            en: "A towering 185 cm enigmatic figure marked by distinctive tattoos. Operating in the shadows of the strange book and academy anomaly, he deepens the unsettling mystery behind Endless Tales."
+          },
+          traits: {
+            ko: ["185cm 장신", "타투", "미스터리", "세계관의 열쇠"],
+            ja: ["185cm", "タトゥー", "ミステリー", "物語の鍵"],
+            en: ["185 cm", "Tattoo", "Enigmatic", "Key Mystery"]
+          }
+        }
+      };
+
+      const mediaCatalog = [
+        {
+          id: "ios",
+          category: "game",
+          badge: "iOS / Android",
+          date: "2022.12.15",
+          code: "App Store ID 1659173501",
+          thumb: assets.kvBanner,
+          url: "https://apps.apple.com/jp/app/bl-%E3%82%84%E3%81%8A%E3%81%84-%E5%A5%B3%E6%80%A7%E5%90%91%E3%81%91%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AA%E3%83%BC%E3%83%8E%E3%83%99%E3%83%AB%E3%82%B2%E3%83%BC%E3%83%A0-%E7%A9%BA%E7%99%BD%E5%A5%87%E8%AD%9A/id1659173501",
+          title: {
+            ko: "空白奇譚 〜生なる走馬燈〜 (모바일판)",
+            ja: "BL やおい 女性向けストーリーノベルゲーム 空白奇譚",
+            en: "Blank Page ~Endless Tales~ (Mobile App)"
+          },
+          meta: {
+            ko: "무료 (인앱 결제) · ★4.5 (3,108건) · 21개 언어",
+            ja: "無料（アプリ内課金）・★4.5（3,108件）・21言語",
+            en: "Free (IAP) · ★4.5 (3,108 ratings) · 21 Languages"
+          },
+          desc: {
+            ko: "시리즈의 원점이 된 스마트폰 비주얼 노벨. 2개 언어 동시 자막 기능과 세로 화면 최적화로 전 세계 팬들에게 사랑받는 대표작.",
+            ja: "シリーズの原点となるスマホ向けビジュアルノベル。二言語同時字幕機能を搭載し、全世界に向けて配信中。",
+            en: "The flagship mobile visual novel featuring 21 languages and dual-language simultaneous subtitles."
+          }
+        },
+        {
+          id: "dlsite-pc",
+          category: "game",
+          badge: "Windows PC",
+          date: "2023.10.30",
+          code: "DLsite RJ01114647",
+          thumb: assets.cgCollage,
+          url: "https://www.dlsite.com/bl/work/=/product_id/RJ01114647.html",
+          title: {
+            ko: "空白奇譚 〜生なる走馬燈〜 [PC판]",
+            ja: "【BL・やおい】空白奇譚 ビジュアルノベルゲーム 〜生なる走馬燈〜 PC版",
+            en: "Blank Page ~Endless Tales~ [PC Ver.]"
+          },
+          meta: {
+            ko: "DLsite PC 패키지 · 서클 코미노 (comino)",
+            ja: "DLsite PC版・サークルコミノ",
+            en: "DLsite Windows PC Edition · Circle comino"
+          },
+          desc: {
+            ko: "광고나 대기 시간 없이 PC 큰 화면으로 본편 시나리오와 일러스트를 온전히 소장할 수 있는 공식 Windows PC 버전.",
+            ja: "PCの大画面でシナリオとイラストをじっくり堪能できる、DLsite配信のWindows PC版。",
+            en: "Standalone Windows PC edition on DLsite for uninterrupted reading of the full visual novel."
+          }
+        },
+        {
+          id: "stove-pc",
+          category: "game",
+          badge: "STOVE PC",
+          date: "UPCOMING",
+          code: "STOVE #107534",
+          thumb: assets.kvClean,
+          url: "https://store.onstove.com/ja/games/107534",
+          title: {
+            ko: "空白奇譚 (STOVE PC 스토어판)",
+            ja: "【BL・やおい】女性向けストーリーノベルゲーム 空白奇譚 (STOVE)",
+            en: "Blank Page ~Endless Tales~ (STOVE Store)"
+          },
+          meta: {
+            ko: "Windows PC · 16세 이상 · 출시 예정",
+            ja: "Windows PC・16歳以上・リリース予定",
+            en: "Windows PC · Ages 16+ · Upcoming Release"
+          },
+          desc: {
+            ko: "스마일게이트 STOVE 인디 스토어를 통해 전개 예정인 Windows PC 다운로드 버전.",
+            ja: "COMINO Inc.よりSTOVEストアにてリリース予定のWindows PCダウンロード版。",
+            en: "Upcoming Windows PC release published by COMINO Inc. on the STOVE Store platform."
+          }
+        },
+        {
+          id: "voice-kyou",
+          category: "voice",
+          badge: "Voice Drama",
+          date: "2023.10.24",
+          code: "DLsite RJ01111841",
+          thumb: "",
+          url: "https://www.dlsite.com/bl/work/=/product_id/RJ01111841.html",
+          title: {
+            ko: "空白奇譚【響秋編】～月組でお試し～",
+            ja: "空白奇譚【響秋編】～月組でお試し～",
+            en: "Blank Page [Kyou × Akito] Voice Drama"
+          },
+          meta: {
+            ko: "¥550 · CV: 相原進 / さめたろう · 작화: まめタロス",
+            ja: "550円・出演：相原進 / さめたろう・イラスト：まめタロス",
+            en: "¥550 · Cast: Aihara Susumu / Sametarou · Art: Mametaros"
+          },
+          desc: {
+            ko: "앱 게임판 쿄 루트 해피엔딩 이후의 후일담을 음성 작품화. 고서점 아르바이트에서 시작되는 두 사람의 달콤한 에피소드.",
+            ja: "アプリゲーム版『空白奇譚』響編ハッピーエンド後の後日談を音声作品化。ゲーム未プレイでも楽しめるボイスドラマ。",
+            en: "Official voiced after-story following Kyou's Happy Ending, scripted by Tsutaya Iku."
+          }
+        },
+        {
+          id: "voice-shuugo",
+          category: "voice",
+          badge: "Voice Drama",
+          date: "2023.11",
+          code: "DLsite RJ01119861",
+          thumb: "",
+          url: "https://www.dlsite.com/bl/work/=/product_id/RJ01119861.html",
+          title: {
+            ko: "空白奇譚【修秋編】～先輩式恋人の躾方～",
+            ja: "空白奇譚【修秋編】～先輩式恋人の躾方～",
+            en: "Blank Page [Shugo × Akito] Voice Drama"
+          },
+          meta: {
+            ko: "DLsite 음성 작품 · 슈고 루트 해피엔드 후일담",
+            ja: "DLsite 音声作品・修吾編ハッピーエンド後日談",
+            en: "DLsite Audio Drama · Shugo Happy End After-Story"
+          },
+          desc: {
+            ko: "학생회장 세라 슈고 루트 해피엔딩 이후를 그린 공식 보이스 드라마 후일담 작품.",
+            ja: "アプリゲーム版『空白奇譚』修吾編ハッピーエンド後の後日談を描いた公式ボイス作品。",
+            en: "Official voiced after-story continuing the relationship after Shugo's Happy Ending."
+          }
+        },
+        {
+          id: "comic-kyou",
+          category: "comic",
+          badge: "Comic",
+          date: "2024.11.18",
+          code: "DLsite RJ01293493",
+          thumb: assets.comicKv,
+          url: "https://www.dlsite.com/bl/work/=/product_id/RJ01293493.html",
+          title: {
+            ko: "空白奇譚 〜生なる走馬燈〜 코믹스 (쿄 편)",
+            ja: "【BL・やおい】空白奇譚 〜生なる走馬燈〜 同人誌・漫画（響編）",
+            en: "Blank Page ~Endless Tales~ Official Comic (Kyou Arc)"
+          },
+          meta: {
+            ko: "¥990~ · 17페이지 · 시나리오: 蔦屋育 · 작화: まめタロス",
+            ja: "990円〜・17ページ・シナリオ：蔦屋育・作画：まめタロス",
+            en: "¥990+ · 17 pages · Scenario: Tsutaya Iku · Art: Mametaros"
+          },
+          desc: {
+            ko: "명작 BL 노벨 게임의 매력을 만화 특유의 연출로 재탄생시킨 공식 코믹스화 작품.",
+            ja: "ゲームの魅力はそのままに、漫画ならではの表現力で描かれる公式コミック版（響編）。",
+            en: "Official comic adaptation bringing Kyou's storyline to life through sequential manga art."
+          }
+        }
+      ];
+
+      const state = {
+        lang: "ko",
+        kvMode: "clean",
+        sceneIdx: 0,
+        pair: "ja-ko",
+        charId: "akito",
+        mediaFilter: "all"
+      };
+
+      let toastTimer = null;
+
+      function bindStaticImages() {
+        document.getElementById("heroBackdropImg").src = assets.kvBanner;
+        document.getElementById("storyCgImg").src = assets.cgCollage;
+        document.getElementById("ssAkitoImg").src = assets.ssAkito;
+        document.getElementById("ssShuugoImg").src = assets.ssShuugo;
+        document.getElementById("ssKyouImg").src = assets.ssKyou;
+        document.getElementById("tabAkitoImg").src = assets.akitoAvatar;
+        document.getElementById("tabShuugoImg").src = assets.shuugoAvatar;
+        document.getElementById("tabKyouImg").src = assets.kyouAvatar;
+        document.getElementById("mediaComicKvImg").src = assets.comicKv;
+      }
+
+      function showToast(msg) {
+        const toast = document.getElementById("toast");
+        const toastText = document.getElementById("toastText");
+        if (!toast || !toastText) return;
+        toastText.textContent = msg;
+        toast.classList.remove("hidden");
+        toast.classList.add("flex");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toast.classList.add("hidden");
+          toast.classList.remove("flex");
+        }, 3400);
+      }
+
+      function openLightbox(src, title) {
+        const kvModal = document.getElementById("kvModal");
+        const img = document.getElementById("lightboxImg");
+        const titleEl = document.getElementById("lightboxTitle");
+        if (!kvModal || !img) return;
+        img.src = src;
+        if (titleEl) titleEl.textContent = title || "空白奇譚 〜生なる走馬燈〜";
+        kvModal.classList.remove("hidden");
+        kvModal.classList.add("flex");
+      }
+
+      function closeLightbox() {
+        const kvModal = document.getElementById("kvModal");
+        if (!kvModal) return;
+        kvModal.classList.add("hidden");
+        kvModal.classList.remove("flex");
+      }
+
+      function renderHeroKv() {
+        const img = document.getElementById("heroKvImg");
+        const wrap = document.getElementById("kvAspectWrap");
+        if (img && wrap) {
+          if (state.kvMode === "clean") {
+            img.src = assets.kvClean;
+            wrap.className = "aspect-square w-full overflow-hidden";
+          } else {
+            img.src = assets.kvBanner;
+            wrap.className = "aspect-video w-full overflow-hidden";
+          }
+        }
+        document.querySelectorAll(".kv-mode-btn").forEach((btn) => {
+          const active = btn.getAttribute("data-kv-mode") === state.kvMode;
+          btn.className = "kv-mode-btn pb-1 border-b transition " +
+            (active ? "text-[#f3eee5] border-[#b8252c]" : "text-[#7a736a] border-transparent hover:text-[#f3eee5]");
+        });
+      }
+
+      function renderStaticTranslations() {
+        const dict = i18n[state.lang];
+        document.documentElement.lang = state.lang;
+        document.querySelectorAll("[data-i18n]").forEach((el) => {
+          const key = el.getAttribute("data-i18n");
+          if (dict[key] !== undefined) {
+            el.textContent = dict[key];
+          }
+        });
+
+        document.querySelectorAll(".lang-btn").forEach((btn) => {
+          const active = btn.getAttribute("data-lang-btn") === state.lang;
+          btn.className = "lang-btn pb-0.5 border-b transition " +
+            (active ? "text-[#f3eee5] border-[#b8252c]" : "text-[#7a736a] border-transparent hover:text-[#f3eee5]");
+        });
+      }
+
+      function renderScenePreview() {
+        const sc = scenes[state.sceneIdx];
+        const [pLang, sLang] = state.pair.split("-");
+        document.getElementById("sceneLabel").textContent = sc.label;
+        document.getElementById("pairBadge").textContent = pLang.toUpperCase() + " / " + sLang.toUpperCase();
+        document.getElementById("primaryLine").textContent = sc[pLang];
+        document.getElementById("secondaryLine").textContent = sc[sLang];
+
+        document.querySelectorAll(".scene-btn").forEach((btn) => {
+          const active = Number(btn.getAttribute("data-scene")) === state.sceneIdx;
+          btn.className = "scene-btn pb-1 border-b-2 transition font-mincho " +
+            (active ? "text-[#1a1716] border-[#b8252c] font-bold" : "text-[#8a8076] border-transparent hover:text-[#1a1716]");
+        });
+
+        document.querySelectorAll(".pair-btn").forEach((btn) => {
+          const active = btn.getAttribute("data-pair") === state.pair;
+          btn.className = "pair-btn px-2 py-0.5 transition " +
+            (active ? "bg-[#1a1716] text-[#f3eee5]" : "text-[#645c54] hover:text-[#1a1716]");
+        });
+      }
+
+      function renderCharacter() {
+        const c = characters[state.charId];
+        const lang = state.lang;
+
+        document.querySelectorAll(".char-tab").forEach((btn) => {
+          const active = btn.getAttribute("data-char") === state.charId;
+          btn.classList.toggle("tab-underline-active", active);
+        });
+
+        const portraitImg = document.getElementById("charPortraitImg");
+        const mysteryOverlay = document.getElementById("charMysteryOverlay");
+        const sheetBtn = document.getElementById("openCharSheetBtn");
+
+        if (c.image) {
+          portraitImg.src = c.image;
+          portraitImg.alt = c.jpName + " (" + c.romaji + ")";
+          portraitImg.classList.remove("hidden");
+          mysteryOverlay.classList.add("hidden");
+          mysteryOverlay.classList.remove("flex");
+        } else {
+          portraitImg.classList.add("hidden");
+          mysteryOverlay.classList.remove("hidden");
+          mysteryOverlay.classList.add("flex");
+        }
+
+        if (sheetBtn) {
+          sheetBtn.classList.toggle("hidden", !c.sheet);
+        }
+
+        document.getElementById("charArcana").textContent = c.arcana;
+        document.getElementById("charKanjiBig").textContent = c.kanjiBig;
+        document.getElementById("charWishVertical").textContent = c.wishVertical;
+        document.getElementById("charRoleBadge").textContent = c.role[lang];
+
+        const cvBadge = document.getElementById("charCvBadge");
+        if (c.cv) {
+          cvBadge.textContent = c.cv;
+          cvBadge.classList.remove("hidden");
+        } else {
+          cvBadge.classList.add("hidden");
+        }
+
+        document.getElementById("charDisplayName").textContent = lang === "ko" ? `${c.koName} — ${c.jpName}` : c.jpName;
+        document.getElementById("charSubName").textContent = c.romaji;
+        document.getElementById("charWish").textContent = c.wish[lang];
+        document.getElementById("charBirthday").textContent = c.birthday[lang];
+        document.getElementById("charHeight").textContent = c.height;
+        document.getElementById("charMedia").textContent = c.media[lang];
+        document.getElementById("charBio").textContent = c.bio[lang];
+
+        const traitsWrap = document.getElementById("charTraits");
+        traitsWrap.innerHTML = "";
+        c.traits[lang].forEach((t) => {
+          const span = document.createElement("span");
+          span.textContent = "/ " + t;
+          traitsWrap.appendChild(span);
+        });
+
+        const panel = document.getElementById("charDetailPanel");
+        panel.classList.remove("reveal-fade");
+        void panel.offsetWidth;
+        panel.classList.add("reveal-fade");
+      }
+
+      function renderMediaMix() {
+        const dict = i18n[state.lang];
+        const counts = {
+          all: mediaCatalog.length,
+          game: mediaCatalog.filter((m) => m.category === "game").length,
+          voice: mediaCatalog.filter((m) => m.category === "voice").length,
+          comic: mediaCatalog.filter((m) => m.category === "comic").length
+        };
+
+        document.querySelectorAll(".filter-btn").forEach((btn) => {
+          const f = btn.getAttribute("data-filter");
+          const active = f === state.mediaFilter;
+          btn.textContent = `${dict["filter_" + f]} (${counts[f]})`;
+          btn.classList.toggle("filter-underline-active", active);
+        });
+
+        const filtered = state.mediaFilter === "all"
+          ? mediaCatalog
+          : mediaCatalog.filter((m) => m.category === state.mediaFilter);
+
+        document.getElementById("mediaCountText").textContent = dict.media_count.replace("{n}", String(filtered.length));
+
+        const grid = document.getElementById("mediaGrid");
+        grid.innerHTML = "";
+
+        filtered.forEach((item) => {
+          const card = document.createElement("article");
+          card.className = "bg-[#faf6ef] border border-[#1a1716]/15 flex flex-col justify-between hover:border-[#b8252c]/60 transition reveal-fade";
+
+          const thumbHtml = item.thumb
+            ? `<div class="h-40 w-full overflow-hidden border-b border-[#1a1716]/10 bg-[#141212]">
+                 <img src="${item.thumb}" alt="${item.title[state.lang]}" class="w-full h-full object-cover object-top" />
+               </div>`
+            : `<div class="h-24 w-full border-b border-[#1a1716]/10 bg-[#171515] px-5 flex items-center justify-between text-[#f3eee5]">
+                 <span class="font-mincho text-xs tracking-[0.26em] text-[#a38859]">AUDIO DRAMA</span>
+                 <span class="text-[11px] font-mono text-[#8f877c]">${item.code}</span>
+               </div>`;
+
+          card.innerHTML = `
+            <div>
+              ${thumbHtml}
+              <div class="p-5 space-y-2.5">
+                <div class="flex items-center justify-between text-[10px] tracking-[0.2em] uppercase">
+                  <span class="text-[#b8252c] font-semibold">${item.badge}</span>
+                  <span class="font-mono text-[#645c54]">${item.date}</span>
+                </div>
+                <h3 class="font-mincho text-base font-bold text-[#1a1716] leading-snug">${item.title[state.lang]}</h3>
+                <p class="text-[11px] text-[#8a6f42]">${item.meta[state.lang]}</p>
+                <p class="text-xs text-[#574f48] leading-relaxed">${item.desc[state.lang]}</p>
+              </div>
+            </div>
+            <div class="px-5 py-3.5 border-t border-[#1a1716]/10 flex items-center justify-between text-xs">
+              <span class="font-mono text-[11px] text-[#7a736a]">${item.code}</span>
+              <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="uppercase tracking-[0.16em] text-[11px] font-semibold text-[#1a1716] hover:text-[#b8252c] transition">
+                ${dict.media_open_store} ↗
+              </a>
+            </div>
+          `;
+          grid.appendChild(card);
+        });
+      }
+
+      function renderAll() {
+        renderStaticTranslations();
+        renderHeroKv();
+        renderScenePreview();
+        renderCharacter();
+        renderMediaMix();
+      }
+
+      // Bindings
+      document.querySelectorAll(".lang-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          state.lang = btn.getAttribute("data-lang-btn");
+          if (state.lang === "ko") state.pair = "ja-ko";
+          else if (state.lang === "en") state.pair = "ja-en";
+          renderAll();
+        });
+      });
+
+      document.querySelectorAll(".kv-mode-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          state.kvMode = btn.getAttribute("data-kv-mode");
+          renderHeroKv();
+        });
+      });
+
+      document.getElementById("openKvModalBtn").addEventListener("click", () => {
+        const src = state.kvMode === "clean" ? assets.kvClean : assets.kvBanner;
+        openLightbox(src, "空白奇譚 〜生なる走馬燈〜 Official Key Visual");
+      });
+
+      document.getElementById("cgTriggerBtn").addEventListener("click", () => {
+        openLightbox(assets.cgCollage, "空白奇譚 Official Event CG");
+      });
+
+      document.getElementById("comicKvTriggerBtn").addEventListener("click", () => {
+        openLightbox(assets.comicKv, "空白奇譚 Official Comic Edition Key Visual");
+      });
+
+      document.querySelectorAll(".ss-trigger").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const who = btn.getAttribute("data-ss");
+          if (who === "akito") openLightbox(assets.ssAkito, "In-Game Screenshot — Tsukishiro Akito");
+          else if (who === "shuugo") openLightbox(assets.ssShuugo, "In-Game Screenshot — Sera Shugo");
+          else openLightbox(assets.ssKyou, "In-Game Screenshot — Tsukimiya Kyou");
+        });
+      });
+
+      document.getElementById("openCharSheetBtn").addEventListener("click", () => {
+        const c = characters[state.charId];
+        if (c && c.sheet) {
+          openLightbox(c.sheet, `${c.jpName} (${c.romaji}) — Official Profile Sheet`);
+        }
+      });
+
+      document.getElementById("closeKvModalBtn").addEventListener("click", closeLightbox);
+      document.getElementById("kvModal").addEventListener("click", (e) => {
+        if (e.target === document.getElementById("kvModal")) closeLightbox();
+      });
+
+      document.querySelectorAll(".scene-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          state.sceneIdx = Number(btn.getAttribute("data-scene"));
+          renderScenePreview();
+        });
+      });
+
+      document.querySelectorAll(".pair-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          state.pair = btn.getAttribute("data-pair");
+          renderScenePreview();
+        });
+      });
+
+      document.getElementById("nextSceneBtn").addEventListener("click", () => {
+        state.sceneIdx = (state.sceneIdx + 1) % scenes.length;
+        renderScenePreview();
+      });
+
+      document.querySelectorAll(".char-tab").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          state.charId = btn.getAttribute("data-char");
+          renderCharacter();
+        });
+      });
+
+      document.querySelectorAll(".filter-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          state.mediaFilter = btn.getAttribute("data-filter");
+          renderMediaMix();
+        });
+      });
+
+      // Mobile Menu
+      const mobileMenuBtn = document.getElementById("mobileMenuBtn");
+      const mobileMenu = document.getElementById("mobileMenu");
+      mobileMenuBtn.addEventListener("click", () => {
+        const isHidden = mobileMenu.classList.toggle("hidden");
+        mobileMenuBtn.setAttribute("aria-expanded", String(!isHidden));
+      });
+      document.querySelectorAll(".mobile-nav-link").forEach((link) => {
+        link.addEventListener("click", () => {
+          mobileMenu.classList.add("hidden");
+          mobileMenuBtn.setAttribute("aria-expanded", "false");
+        });
+      });
+
+      // Inquiry Modal
+      const inquiryModal = document.getElementById("inquiryModal");
+      function openModal() {
+        inquiryModal.classList.remove("hidden");
+        inquiryModal.classList.add("flex");
+        mobileMenu.classList.add("hidden");
+      }
+      function closeModal() {
+        inquiryModal.classList.add("hidden");
+        inquiryModal.classList.remove("flex");
+      }
+
+      document.getElementById("openInquiryBtn").addEventListener("click", openModal);
+      document.getElementById("mobileInquiryBtn").addEventListener("click", openModal);
+      document.getElementById("footerInquiryBtn").addEventListener("click", openModal);
+      document.getElementById("closeInquiryBtn").addEventListener("click", closeModal);
+      inquiryModal.addEventListener("click", (e) => {
+        if (e.target === inquiryModal) closeModal();
+      });
+
+      document.getElementById("inquiryForm").addEventListener("submit", (e) => {
+        e.preventDefault();
+        const name = document.getElementById("inquiryName").value.trim();
+        const email = document.getElementById("inquiryEmail").value.trim();
+        const msg = document.getElementById("inquiryMessage").value.trim();
+        const err = document.getElementById("formError");
+
+        if (!name || !email || !email.includes("@") || !msg) {
+          err.textContent = i18n[state.lang].form_err;
+          err.classList.remove("hidden");
+          return;
+        }
+        err.classList.add("hidden");
+        e.target.reset();
+        closeModal();
+        showToast(i18n[state.lang].toast_submitted);
+      });
+
+      // Copy Email with Fallback
+      document.getElementById("copyEmailBtn").addEventListener("click", () => {
+        const email = "info@comino.co.jp";
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(email).then(
+            () => showToast(i18n[state.lang].toast_copied),
+            () => fallbackCopy(email)
+          );
+        } else {
+          fallbackCopy(email);
+        }
+      });
+
+      function fallbackCopy(text) {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand("copy"); } catch (_) {}
+        document.body.removeChild(ta);
+        showToast(i18n[state.lang].toast_copied);
+      }
+
+      bindStaticImages();
+      renderAll();
+    })();
+  </script>
+</body>
+</html>
